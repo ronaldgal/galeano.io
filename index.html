@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Portfolio de Ronald Galeano, estudiante de Ingeniería Informática, Help Desk Senior y programador junior interesado en Java, backend, frontend, Python y Machine Learning.">
+    <title>Ronald Galeano — Help Desk Senior y Programador junior</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="topbar">
+        <nav class="nav wrap" aria-label="Navegación principal">
+            <a class="wordmark" href="#inicio" aria-label="Ronald Galeano, inicio">ronald<span>.galeano</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero wrap" id="inicio">
+            <div class="hero-grid">
+                <div class="reveal">
+                    <div class="eyebrow">Programador junior</div>
+                    <h1>Hola, soy<br>Ronald<span>.</span></h1>
+                    <p class="hero-copy">Estoy creciendo como desarrollador <strong>Java</strong>, creando soluciones claras y aprendiendo algo nuevo en cada proyecto<span id="typed-suffix" aria-live="polite"></span><span class="cursor" aria-hidden="true"></span></p>
+                    <div class="hero-actions">
+                        <a class="button" href="#proyectos">Ver proyectos
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                        </a>
+                        <a class="button button-secondary" href="#sobre-mi">Conoceme un poco</a>
+                    </div>
+                </div>
+                <div class="terminal reveal" aria-label="Fragmento de código Java con Spring Boot">
+                    <div class="terminal-bar"><i></i><i></i><i></i><span class="terminal-title">TurnoService.java</span></div>
+                    <div class="code-window" aria-hidden="true">
+                        <span class="code-line"><span class="code-num">01</span><span class="code-key">@Service</span></span>
+                        <span class="code-line"><span class="code-num">02</span><span class="code-key">@RequiredArgsConstructor</span></span>
+                        <span class="code-line"><span class="code-num">03</span><span class="code-muted">public class </span><span class="code-class">TurnoService</span> {</span>
+                        <span class="code-line"><span class="code-num">04</span>    <span class="code-muted">private final </span><span class="code-class">TurnoRepository</span> repo;</span>
+                        <span class="code-line"><span class="code-num">05</span></span>
+                        <span class="code-line"><span class="code-num">06</span>    <span class="code-key">@Transactional</span></span>
+                        <span class="code-line"><span class="code-num">07</span>    <span class="code-class">TurnoDto</span> reservar(</span>
+                        <span class="code-line"><span class="code-num">08</span>        <span class="code-key">@Valid</span> <span class="code-class">TurnoRequest</span> req) {</span>
+                        <span class="code-line"><span class="code-num">09</span>        <span class="code-muted">var </span>turno = <span class="code-class">Turno</span>.from(req);</span>
+                        <span class="code-line"><span class="code-num">10</span>        <span class="code-muted">return </span><span class="code-class">TurnoDto</span>.from(repo.save(turno));</span>
+                        <span class="code-line"><span class="code-num">11</span>    }</span>
+                        <span class="code-line"><span class="code-num">12</span>}</span>
+                    </div>
+                    <div class="terminal-footer"><span>● modo aprendizaje</span><span>Java · Spring Boot</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="sobre-mi">
+            <div class="wrap about-grid">
+                <div class="reveal">
+                    <p class="section-label">I / Sobre mí</p>
+                    <h2>Código con<br>intención.</h2>
+                </div>
+                <div class="about-copy reveal">
+                    <p>Soy <strong>Ronald Galeano</strong>, estudiante de Ingeniería Informática, Help Desk Senior y programador junior interesado en el desarrollo backend y frontend. Me gusta entender cómo funcionan las cosas y convertir problemas cotidianos en soluciones de software sencillas y funcionales.</p>
+                    <p>Estoy fortaleciendo mis conocimientos en Java, APIs, SQL y desarrollo web, además de explorar la automatización de procesos con inteligencia artificial. Busco seguir aprendiendo, colaborar en equipo y aportar atención al detalle en cada línea de código.</p>
+                    <div class="about-note">
+                        <span class="note-kicker">Mi forma de trabajar</span>
+                        <p>Aprender haciendo. Construir, probar, mejorar y volver a empezar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-soft" id="tecnologias">
+            <div class="wrap">
+                <div class="section-heading reveal">
+                    <div><p class="section-label">II / Tecnologías</p><h2>Mis herramientas.</h2></div>
+                    <p class="section-intro">Herramientas y conceptos de desarrollo backend y frontend, SQL, Python y Machine Learning, automatización con inteligencia artificial y soporte remoto con RustDesk.</p>
+                </div>
+                <div class="skills-grid">
+                    <article class="skill-card reveal"><img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="" loading="lazy"><h3>Java</h3><p>Fundamentos y POO</p></article>
+                    <article class="skill-card reveal"><img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="" loading="lazy"><h3>Spring Boot</h3><p>APIs y servicios backend</p></article>
+                    <article class="skill-card reveal"><svg class="skill-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 11c0-4 34-4 34 0v26c0 6-34 6-34 0V11Z" fill="#4479A1"/><ellipse cx="24" cy="11" rx="17" ry="5" fill="#6BA5C8"/><path d="M7 20c0 6 34 6 34 0M7 29c0 6 34 6 34 0" fill="none" stroke="#fff" stroke-width="2"/></svg><h3>SQL</h3><p>Consultas y bases de datos</p></article>
+                    <article class="skill-card reveal"><span class="skill-icon skill-icon-pair" aria-hidden="true"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="" loading="lazy"><svg viewBox="0 0 32 32"><g fill="none" stroke="#7C3AED" stroke-width="2"><path d="M6 7 16 16 26 6M6 7 7 25l9-9 10 10M16 16l10-10"/></g><circle cx="6" cy="7" r="3" fill="#3776AB"/><circle cx="16" cy="16" r="3" fill="#7C3AED"/><circle cx="26" cy="6" r="3" fill="#F2C94C"/><circle cx="7" cy="25" r="3" fill="#2EAD62"/><circle cx="26" cy="26" r="3" fill="#E76F51"/></svg></span><h3>Python &amp; Machine Learning</h3><p>Programación y aprendizaje automático</p></article>
+                    <article class="skill-card reveal"><img class="skill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="" loading="lazy"><h3>Git</h3><p>Control de versiones</p></article>
+                    <article class="skill-card reveal"><svg class="skill-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="7" width="38" height="27" rx="4" fill="#F06439"/><path d="M18 41h12M24 34v7" stroke="#30343B" stroke-width="3" stroke-linecap="round"/><path d="M15 20h18M24 14l6 6-6 6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>RustDesk</h3><p>Soporte remoto y asistencia técnica</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="proyectos">
+            <div class="wrap">
+                <div class="section-heading reveal">
+                    <div><p class="section-label">III / Laboratorio</p><h2>Ideas en construcción.</h2></div>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <div class="project-art" aria-hidden="true"><div class="mini-ui"><div class="mini-ui-top"><span class="mini-dash"></span><span class="mini-square"></span></div><div class="mini-row"><span></span><span></span></div><div class="mini-row"><span></span><span></span></div><div class="mini-row"><span></span><span></span></div></div></div>
+                        <div class="project-body"><span class="project-type">Proyecto personal · I</span><h3>Gestión de finanzas personales</h3><p>Aplicación para registrar ingresos y egresos, clasificar movimientos y consultar resúmenes de presupuesto mediante persistencia estructurada.</p><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">SQL</span></div></div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-art" aria-hidden="true"><div class="api-art"><div class="api-line"><b>GET</b><span>/api/productos</span></div><div class="api-rule"></div><div class="api-line"><b>200</b><span>application/json</span></div><div class="api-line"><span>{ "items": [...] }</span></div></div></div>
+                        <div class="project-body"><span class="project-type">Proyecto personal · II</span><h3>Automatización de datos con IA</h3><p>Diseño de una base de datos con flujos automatizados para organizar registros y aplicar asistencia de inteligencia artificial al procesamiento de información.</p><div class="tags"><span class="tag">Base de datos</span><span class="tag">Automatización</span><span class="tag">IA</span></div></div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-art" aria-hidden="true"><div class="data-art"><span style="height:35%"></span><span style="height:58%"></span><span style="height:43%"></span><span style="height:78%"></span><span style="height:62%"></span><span style="height:94%"></span></div></div>
+                        <div class="project-body"><span class="project-type">Proyecto personal · III</span><h3>Gestión de citas</h3><p>Software para administrar agendas, disponibilidad, reservas y datos de clientes, con operaciones centralizadas para el seguimiento de citas.</p><div class="tags"><span class="tag">Java</span><span class="tag">API REST</span><span class="tag">SQL</span></div></div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-art" aria-hidden="true"><div class="api-art"><div class="api-line"><b>WIFI</b><span>network scan</span></div><div class="api-rule"></div><div class="api-line"><b>DEV</b><span>client inventory</span></div><div class="api-line"><span>authorized networks</span></div></div></div>
+                        <div class="project-body"><span class="project-type">Proyecto personal · IV</span><h3>Inventario de dispositivos Wi-Fi</h3><p>Herramienta de diagnóstico para detectar redes y visualizar dispositivos conectados en redes propias o con autorización de administración.</p><div class="tags"><span class="tag">Redes</span><span class="tag">Wi-Fi</span><span class="tag">Monitoreo</span></div></div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-art project-art-schematic"><a class="rp2040-schematic-link" href="RP2040-Zero-schematic-diagram.webp" target="_blank" rel="noopener noreferrer" aria-label="Abrir el esquema completo del RP2040-Zero"><img class="rp2040-schematic" src="RP2040-Zero-schematic-diagram.webp" alt="Diagrama esquemático del módulo RP2040-Zero" loading="lazy"></a></div>
+                        <div class="project-body"><span class="project-type">Prototipo embebido · V</span><h3>Plataforma USB HID con RP2040-Zero</h3><p>Prototipo de pruebas controladas de dispositivos HID, con indicador LED para mostrar el estado de conexión y facilitar la observación del sistema.</p><div class="tags"><span class="tag">RP2040-Zero</span><span class="tag">USB HID</span><span class="tag">Hardware</span></div></div>
+                    </article>
+                </div>
+                <p class="project-disclaimer">Proyectos personales y prototipos en desarrollo. Las pruebas de redes y dispositivos se realizan únicamente en entornos propios o autorizados.</p>
+            </div>
+        </section>
+
+        <section class="section section-soft" id="contacto">
+            <div class="wrap">
+                <div class="contact-card reveal">
+                    <div><p class="section-label">IV / Contacto</p><h2>¿Hacemos algo bueno?</h2><p>Estoy abierto a aprender, colaborar y conversar sobre oportunidades en desarrollo de software. </p> <br> <p>galeanoronald854@gmail.com</p></div>
+                    <span class="contact-mark" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+                    </span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer><div class="wrap footer-inner"><span role="img" aria-label="Una taza de café">☕</span></div></footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
